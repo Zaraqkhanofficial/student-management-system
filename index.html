@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Management System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<div class="logo">
+<h1><i class="fa-solid fa-graduation-cap"></i>
+Student Management System</h1>
+</div>
+
+<div class="header-right">
+
+<p id="date"></p>
+
+<button onclick="toggleMode()">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+<div class="admin">
+
+<img src="https://via.placeholder.com/50">
+
+<div>
+<h4>Admin</h4>
+<p>Administrator</p>
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ================= DASHBOARD ================= -->
+
+<section class="dashboard">
+
+<div class="card">
+<i class="fa-solid fa-user-graduate"></i>
+<h2>120</h2>
+<p>Students</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-book"></i>
+<h2>10</h2>
+<p>Courses</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-chalkboard-user"></i>
+<h2>18</h2>
+<p>Teachers</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-chart-line"></i>
+<h2>95%</h2>
+<p>Attendance</p>
+</div>
+
+</section>
+
+<!-- ================= ADD STUDENT ================= -->
+
+<div class="container">
+
+<h2>Add Student</h2>
+
+<div class="form">
+
+<input type="text" id="name" placeholder="Student Name">
+
+<input type="text" id="roll" placeholder="Roll Number">
+
+<input type="text" id="reg" placeholder="Registration Number">
+
+<input type="email" id="email" placeholder="Email">
+
+<input type="number" id="phone" placeholder="Phone Number">
+
+<select id="gender">
+
+<option>Male</option>
+<option>Female</option>
+
+</select>
+
+<input type="date" id="dob">
+
+<select id="department">
+
+<option>Software Engineering</option>
+<option>Computer Science</option>
+<option>Information Technology</option>
+
+</select>
+
+<select id="semester">
+
+<option>Semester 1</option>
+<option>Semester 2</option>
+<option>Semester 3</option>
+<option>Semester 4</option>
+
+</select>
+
+<input type="text" id="course" placeholder="Course">
+
+<input type="file">
+
+<textarea
+placeholder="Address"></textarea>
+
+<button onclick="addStudent()">
+<i class="fa-solid fa-plus"></i>
+Add Student
+</button>
+
+</div>
+
+</div>
+
+<!-- ================= SEARCH ================= -->
+
+<div class="search-box">
+
+<input
+type="text"
+id="search"
+placeholder="Search Student..."
+onkeyup="searchStudent()">
+
+<select>
+
+<option>All Departments</option>
+<option>Software Engineering</option>
+<option>Computer Science</option>
+
+</select>
+
+<select>
+
+<option>All Semester</option>
+<option>Semester 1</option>
+<option>Semester 2</option>
+
+</select>
+
+</div>
+
+<!-- ================= TABLE ================= -->
+
+<div class="table-container">
+
+<h2>Student List</h2>
+
+<p>Total Students :
+<span id="total">0</span></p>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Photo</th>
+<th>ID</th>
+<th>Name</th>
+<th>Roll</th>
+<th>Department</th>
+<th>Semester</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Status</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="studentTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<!-- ================= RECENT ACTIVITY ================= -->
+
+<div class="activity">
+
+<h2>Recent Activities</h2>
+
+<ul>
+
+<li>✅ Ali Added Successfully</li>
+
+<li>✏ Sara Updated</li>
+
+<li>🗑 Ahmed Deleted</li>
+
+</ul>
+
+</div>
+
+<!-- ================= EXPORT ================= -->
+
+<div class="export">
+
+<button>
+<i class="fa-solid fa-print"></i>
+Print
+</button>
+
+<button>
+<i class="fa-solid fa-file-pdf"></i>
+PDF
+</button>
+
+<button>
+<i class="fa-solid fa-file-excel"></i>
+Excel
+</button>
+
+<button>
+<i class="fa-solid fa-download"></i>
+Backup
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

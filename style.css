@@ -1,0 +1,260 @@
+/* Professional Student Management System CSS */
+/* Replace your style.css with this file */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#4facfe,#00c6ff,#43e97b);
+background-size:300% 300%;
+animation:bg 12s ease infinite;
+min-height:100vh;
+color:#333;
+}
+
+@keyframes bg{
+0%{background-position:0 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0 50%;}
+}
+
+header{
+width:95%;
+margin:20px auto;
+padding:20px 30px;
+border-radius:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(15px);
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+color:#fff;
+}
+
+.logo h1{font-size:30px;}
+.header-right{display:flex;align-items:center;gap:20px;}
+#date{font-weight:bold;}
+.header-right button{
+width:50px;height:50px;border:none;border-radius:50%;
+background:#fff;cursor:pointer;transition:.3s;
+}
+.header-right button:hover{transform:rotate(20deg) scale(1.1);}
+
+.admin{
+display:flex;
+align-items:center;
+gap:10px;
+background:rgba(255,255,255,.15);
+padding:8px 15px;
+border-radius:50px;
+}
+.admin img{
+width:50px;height:50px;border-radius:50%;
+border:2px solid #fff;
+}
+
+.dashboard{
+width:95%;
+margin:25px auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+padding:25px;
+border-radius:20px;
+text-align:center;
+color:#fff;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.dashboard .card:nth-child(1){background:#4e54c8;}
+.dashboard .card:nth-child(2){background:#00b09b;}
+.dashboard .card:nth-child(3){background:#ff8c00;}
+.dashboard .card:nth-child(4){background:#9c27b0;}
+
+.card i{font-size:40px;margin-bottom:15px;}
+.card h2{font-size:34px;}
+.card p{margin-top:10px;}
+
+.container,
+.table-container,
+.activity,
+.export,
+.search-box{
+width:95%;
+max-width:1200px;
+margin:20px auto;
+padding:25px;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(15px);
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.form{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+input,select,textarea{
+width:100%;
+padding:14px;
+border:none;
+border-radius:10px;
+background:#fff;
+font-size:15px;
+outline:none;
+transition:.3s;
+}
+
+input:focus,select:focus,textarea:focus{
+box-shadow:0 0 10px rgba(13,110,253,.35);
+}
+
+textarea{
+grid-column:1/-1;
+min-height:100px;
+resize:vertical;
+}
+
+.form button{
+grid-column:1/-1;
+}
+
+button{
+padding:14px;
+border:none;
+border-radius:10px;
+background:linear-gradient(45deg,#0d6efd,#00c6ff);
+color:#fff;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:translateY(-3px);
+}
+
+.search-box{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.search-box input,
+.search-box select{
+flex:1;
+min-width:220px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:15px;
+background:#fff;
+border-radius:15px;
+overflow:hidden;
+}
+
+thead{
+background:#0d6efd;
+color:#fff;
+}
+
+th,td{
+padding:14px;
+text-align:center;
+}
+
+tbody tr:nth-child(even){
+background:#f4f8ff;
+}
+
+tbody tr:hover{
+background:#dcecff;
+}
+
+.action-btn{
+padding:8px 12px;
+border-radius:8px;
+color:#fff;
+margin:2px;
+}
+
+.edit{background:#28a745;}
+.delete{background:#dc3545;}
+
+.activity ul{
+list-style:none;
+}
+
+.activity li{
+padding:10px;
+margin:10px 0;
+background:#fff;
+border-left:5px solid #0d6efd;
+border-radius:8px;
+}
+
+.export{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.export button{
+min-width:150px;
+}
+
+.dark{
+background:#1d1d1d;
+}
+
+.dark .container,
+.dark .table-container,
+.dark .activity,
+.dark .export,
+.dark .search-box,
+.dark header{
+background:#2d2d2d;
+color:#fff;
+}
+
+.dark table{
+background:#333;
+color:#fff;
+}
+
+.dark input,
+.dark select,
+.dark textarea{
+background:#444;
+color:#fff;
+}
+
+@media(max-width:768px){
+header{
+flex-direction:column;
+gap:15px;
+text-align:center;
+}
+.header-right{
+flex-direction:column;
+}
+}
